@@ -1,21 +1,26 @@
 
-Portfolio Data Analyst — Laiyna Guezennec
+
+
+
+Portfolio Data Analyst — Laiyna 
 
 Bienvenue sur mon espace GitHub !
-Actuellement en pleine reconversion professionnelle vers le métier de Data Analyst, ce portfolio a pour objectif de centraliser mes projets d'analyse de données, mes exercices pratiques et mes tableaux de bord.
+Actuellement en pleine reconversion professionnelle vers le métier de Data Analyst (dans le cadre d'un Projet de Transition Professionnelle), ce portfolio centralise mes premiers exercices préparatoires ainsi que mes futurs projets d'analyse de données.
 
-🎯 Mon parcours et mes objectifs
+✅ Travaux préparatoires déjà disponibles (ci-dessus)
 
-• Projet : Reconversion professionnelle (Projet de Transition Professionnelle) pour devenir Data Analyst.
-• Compétences en cours d'acquisition :
-	• Manipulation et nettoyage de données (Excel, SQL, Python)
-	• Visualisation de données et création de tableaux de bord (Power BI, Tableau)
-	• Analyse statistique et aide à la décision métier
+• Initiation SQL : Lecture, compréhension et analyse de requêtes de bases de données.
+• Initiation Python : Lecture de scripts et bases de manipulation de données.
 
-📂 Projets à venir
+🎯 Compétences et outils ciblés
 
-• Projet 1 : Nettoyage et exploration d'un jeu de données commerciales (Excel / SQL) — En préparation
-• Projet 2 : Création d'un tableau de bord interactif de suivi des ventes (Power BI) — À venir
-• Projet 3 : Analyse exploratoire de données avec Python (Pandas) — À venir
+• Manipulation et nettoyage de données : Excel, SQL, Python (Pandas)
+• Visualisation et tableaux de bord : Power BI, Tableau
+• Analyse statistique et aide à la décision métier
+
+📂 Projets à venir durant la formation
+
+• Projet 1 : Nettoyage et exploration d'un jeu de données commerciales (Excel / SQL)
+• Projet 2 : Création d'un tableau de bord interactif de suivi des ventes (Power BI)
+• Projet 3 : Analyse exploratoire de données avec Python
 Merci pour votre visite !
-
